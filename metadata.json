@@ -1,0 +1,6 @@
+{
+  "name": "Elden Ring: Nightreign 2D",
+  "description": "A 2D pixel-art roguelike action RPG inspired by Elden Ring Nightreign. Choose your Nightfarer, outrun the shrinking Night's Tide across Limveld, gather Relic Boons, and defeat the Nightlord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
